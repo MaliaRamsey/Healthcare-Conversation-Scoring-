@@ -64,6 +64,10 @@ and the run keeps going.
 
 ## Try it in your browser (Streamlit app)
 
+**Live demo: https://2vjfbgxutbdswngt4wt9mi.streamlit.app/** — deployed
+December 3, 2026 on Streamlit Community Cloud and verified scoring
+live (Example #3 scored Empathy: No, correct).
+
 `streamlit_app.py` is a small web app around the same three prompts:
 pick a dimension, paste a conversation in (plus the record, for
 accuracy), and it shows the Yes / No score, the exact quote used as
@@ -77,10 +81,8 @@ streamlit run streamlit_app.py
 
 It needs an OpenAI API key: set `OPENAI_API_KEY` in the environment,
 or add it in Streamlit secrets (on Streamlit Community Cloud: App
-settings -> Secrets). No key is stored in this repo. To put it online
-free, push this repo to GitHub, go to share.streamlit.io, deploy from
-the repo, and add the key in Secrets — then anyone can try the scorer
-from a link.
+settings -> Secrets). No key is stored in this repo. The live app
+above is already deployed from this repo with the key in Secrets.
 
 ## Files
 
