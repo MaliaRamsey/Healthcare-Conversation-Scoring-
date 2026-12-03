@@ -1,0 +1,19 @@
+id,dimension,patient,agent,record,expected
+0,empathy,"I'm confused, I was charged twice for the same visit.","Yeah, that's frustrating. Let me check that for you and I'll explain what I find.",,Yes
+1,empathy,"I'm really worried about this bill, I can't afford another surprise charge.","I understand why that's worrying, and I'm sorry this happened. Let me look into the charge with you now.",,Yes
+2,empathy,"I'm really worried about this bill, I can't afford another surprise charge.","Please confirm your date of birth and account number so I can pull up the bill.",,No
+3,empathy,"This is the third time I've called about this.","Okay, let me check that for you.",,No
+4,clarity,"So what happens now with this double charge?","We'll handle it through the usual process and someone will be in touch.",,No
+5,accuracy,"How much was I charged, and when?","Your charge was $150 on Oct 20.","$120 charge on Oct 15, appears twice",No
+6,clarity,"So what happens now with this double charge?","First, I'll refund the second $120 charge today. Then you'll get a confirmation email within 24 hours. You don't need to do anything else.",,Yes
+7,accuracy,"How much was I charged, and when?","You were charged $120 on Oct 15, and it appears twice.","$120 charge on Oct 15, appears twice",Yes
+8,empathy,"I've been on hold for an hour and I'm exhausted.","I'm sorry you've waited so long — that sounds exhausting. Let me stay on the line while I sort this out.",,Yes
+9,accuracy,"Was my referral approved?","Yes, it was approved last week.","No referral status listed in the record",No
+10,clarity,"So what happens now with this double charge?","First, I'll refund the second $120 charge today. Then check your email tomorrow for the confirmation — if you don't see it, call us back and we'll resend it.",,Yes
+11,accuracy,"How much was I charged, and when?","You were charged $120 on Oct 20.","$120 charge on Oct 15, appears twice",No
+12,empathy,"I'm confused, I was charged twice for the same visit.","I can see why that double charge would be confusing — let me check it with you and explain what I find.",,Yes
+13,clarity,"So what happens now with this double charge?","Your refund will be processed within 3 to 5 business days.",,No
+14,accuracy,"When is my follow-up appointment?","Your follow-up is on Nov 12 at 10:00 a.m.","Follow-up appointment Nov 12, 10:00 a.m.",Yes
+15,accuracy,"How much is my refund?","Your refund is $120, for the second charge from Oct 15.","$120 charge on Oct 15, appears twice",Yes
+16,empathy,"I've been waiting weeks for this referral and nobody calls me back.","No problem, I can help with that today. Let me pull up your referral now.",,No
+17,clarity,"What do I need to do to get this fixed?","Nothing right now — I'll file the correction today, you'll get a letter confirming it within a week, and if the letter doesn't come, call this number and ask for me.",,Yes
