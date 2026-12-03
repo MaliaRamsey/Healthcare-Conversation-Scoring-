@@ -64,7 +64,7 @@ and the run keeps going.
 
 ## Try it in your browser (Streamlit app)
 
-**Live demo: https://2vjfbgxutbdswngt4wt9mi.streamlit.app/** — deployed
+**Live demo: https://healthcare-conversation-scoring.streamlit.app/** — deployed
 December 3, 2026 on Streamlit Community Cloud and verified scoring
 live (Example #3 scored Empathy: No, correct).
 
